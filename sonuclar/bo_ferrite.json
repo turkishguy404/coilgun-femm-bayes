@@ -1,0 +1,22 @@
+{
+ "grid_best": 0.7990920958853901,
+ "grid_evals": 4480,
+ "thr": 0.7591374910911206,
+ "budget": 80,
+ "rastgele": {
+  "best_mean": 0.6878637526806325,
+  "best_std": 0.048496193874679065,
+  "evals_mean": null,
+  "evals_std": null,
+  "success": "0/10",
+  "seconds": 15.068529844284058
+ },
+ "bayes": {
+  "best_mean": 0.7945948799359178,
+  "best_std": 0.0030091212199282887,
+  "evals_mean": 32.4,
+  "evals_std": 7.002856560004639,
+  "success": "10/10",
+  "seconds": 1170.3671185970306
+ }
+}
